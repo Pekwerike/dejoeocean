@@ -8,13 +8,14 @@ Modern, fast, responsive static website for **DejoeOcean Limited** — Maritime,
 - **Supply / Operations Email:** `supply@dejoeocean.com`
 - **Phone / WhatsApp:** `+234 901 797 6721`
 - **Head Office:** Number 8 Odunlami Street, Off Isashi Road, Lagos, Nigeria
+- **Area of Coverage:** West Africa & Cameroon Seaports (Nigeria, Cameroon, Benin, Togo, Ghana, Côte d'Ivoire, Senegal, Guinea, Sierra Leone, Liberia, The Gambia, Mauritania & offshore terminals)
 
 ## All 13 Included Maritime Services
 1. Clearing & Forwarding
 2. Shipping Agency
 3. Oil Marketing & Marine Bunkering
 4. Cargo & Vessel Management
-5. Fender Supply (24/7 All Nigerian Ports)
+5. Fender Supply (24/7 West Africa & Cameroon Seaports)
 6. Fresh Vegetable & Perishable Supply
 7. Sludge & Slop Disposal
 8. Chandling Provisions & Bonded Stores

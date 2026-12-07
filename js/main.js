@@ -157,6 +157,17 @@
   }
 
   function buildPortOptionsHtml() {
+    if (Array.isArray(company.portGroups) && company.portGroups.length) {
+      return company.portGroups
+        .map(
+          (group) => `
+          <optgroup label="${escapeHtml(group.label)}">
+            ${group.ports.map((p) => `<option value="${escapeHtml(p)}">${escapeHtml(p)}</option>`).join("")}
+          </optgroup>
+        `
+        )
+        .join("");
+    }
     return (company.ports || []).map((p) => `<option value="${escapeHtml(p)}">${escapeHtml(p)}</option>`).join("");
   }
 
@@ -480,7 +491,7 @@
                 </select>
               </div>
               <div class="form-field">
-                <label for="mq-port">Nigerian Port / Terminal</label>
+                <label for="mq-port">West Africa &amp; Cameroon Port / Terminal</label>
                 <select id="mq-port" name="port">
                   ${buildPortOptionsHtml()}
                 </select>
@@ -558,7 +569,7 @@
       const email = (data.get("email") || "").toString().trim();
       const phone = (data.get("phone") || "").toString().trim();
       const service = (data.get("service") || "General Maritime Inquiry").toString().trim();
-      const port = (data.get("port") || "Lagos / Nigerian Port").toString().trim();
+      const port = (data.get("port") || "West Africa / Cameroon Port").toString().trim();
       const details = (data.get("details") || "").toString().trim();
 
       const subject = `[DejoeOcean RFQ] ${service} — ${org || name}`;
